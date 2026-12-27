@@ -6,8 +6,8 @@
   "max_seconds": 60,
   "block": [],
   "model": "gemma3:4b",
-  "check": 15,
+  "check": 40,
   "min_funny": 5,
-  "minutes": 20,
+  "minutes": 25,
   "feed": "../site/feed.js"
 }
