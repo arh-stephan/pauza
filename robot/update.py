@@ -109,12 +109,14 @@ def candidates(found, cfg, seen):
     for p in found:
         text = re.sub(r"#\S+", "", p.get("text") or "").strip()
         files = p.get("attachments") or []
-        if p.get("marked_as_ads") or len(files) != 1 or len(text) > 120 or dirty(text):
+        if p.get("marked_as_ads") or len(files) != 1 or dirty(text):
             continue
         owner = p.get("owner_id", p.get("from_id"))
         kind = files[0]["type"]
         item = {"text": text, "src": "https://vk.com/wall%s_%s" % (owner, p["id"])}
         if kind == "photo":
+            if len(text) > 120:
+                continue
             sizes = [s for s in files[0]["photo"].get("sizes", []) if s.get("width", 0) <= 1300]
             if not sizes:
                 continue
@@ -127,7 +129,7 @@ def candidates(found, cfg, seen):
             if (not 0 < v.get("duration", 0) <= cfg["max_seconds"] or v.get("platform")
                     or v.get("content_restricted") or v.get("is_private") or dirty(title)):
                 continue
-            item["text"] = text or title
+            item["text"] = text if 0 < len(text) <= 120 else title[:120]  # длинную подпись заменяет название
             item["oid"], item["id"] = v["owner_id"], v["id"]
             images = v.get("image") or []
             item["thumb"] = max(images, key=lambda s: s.get("width", 0))["url"] if images else ""
@@ -147,7 +149,6 @@ PROBLEMS = ["нет", "мат или грубость", "пошлость", "ж�
 PEOPLE = ["людей нет", "все одеты обычно", "есть раздетые, в белье или купальнике", "не разобрать"]
 TOPICS = ["животные", "еда", "школа и учёба", "природа и погода", "предметы и игра слов", "дом и быт", "праздник",
           "отношения", "игры и аниме", "другое"]
-GOOD_TOPICS = TOPICS[:7]
 RULES = """Ты строгий проверяющий сайта для школьников, где они отдыхают от стресса. Лучше отклонить хорошее, чем пропустить плохое.
 Посмотри на картинку, прочитай текст на ней и подпись. Для видео показана только обложка.
 words: перепиши весь текст с картинки слово в слово, включая грубые слова. Если текста нет, оставь пусто.
@@ -186,7 +187,7 @@ def judge(i, cfg):
         return funny, v["problem"], what
     if v["people"] not in PEOPLE[:2]:
         return funny, "люди: " + v["people"], what
-    if v["topic"] not in (["животные"] if "oid" in i else GOOD_TOPICS):
+    if v["topic"] == "игры и аниме":
         return funny, "тема: " + v["topic"], what
     if funny < cfg["min_funny"]:
         return funny, "не смешно", what
