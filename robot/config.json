@@ -5,6 +5,9 @@
   "videos": 8,
   "max_seconds": 60,
   "block": [],
-  "models": ["GigaChat-3-Ultra", "GigaChat-2-Max", "GigaChat"],
+  "model": "gemma3:4b",
+  "check": 15,
+  "min_funny": 5,
+  "minutes": 20,
   "feed": "../site/feed.js"
 }
