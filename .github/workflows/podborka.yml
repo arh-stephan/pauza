@@ -1,0 +1,41 @@
+name: Подборка и сайт
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "37 2 * * 1"   # каждый понедельник около 5:37 утра по Москве
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: site
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Найти новые мемы и видео
+        if: github.event_name != 'push'
+        env:
+          VK_KEY: ${{ secrets.VK_KEY }}
+          GIGACHAT_KEY: ${{ secrets.GIGACHAT_KEY }}
+          TZ: Europe/Moscow
+        run: python3 robot/update.py
+      - name: Сохранить подборку
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add site/feed.js robot/seen.json
+          git diff --cached --quiet || git commit -m "Новая подборка"
+          git push
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
