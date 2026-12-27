@@ -3,6 +3,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      nomera:
+        description: "Номера одобренных записей, например 1 3 5. Пусто: искать новые"
+        required: false
+        default: ""
   schedule:
     - cron: "37 2 * * 1"   # каждый понедельник около 5:37 утра по Москве
 permissions:
@@ -19,11 +24,11 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
-      - name: Найти новые мемы и видео
+      - name: Найти или опубликовать
         if: github.event_name != 'push'
         env:
           VK_KEY: ${{ secrets.VK_KEY }}
-          GIGACHAT_KEY: ${{ secrets.GIGACHAT_KEY }}
+          APPROVE: ${{ inputs.nomera }}
           TZ: Europe/Moscow
         run: python3 robot/update.py
       - name: Сохранить подборку
@@ -31,7 +36,7 @@ jobs:
         run: |
           git config user.name "robot"
           git config user.email "robot@users.noreply.github.com"
-          git add site/feed.js robot/seen.json
+          git add -A site robot
           git diff --cached --quiet || git commit -m "Новая подборка"
           git push
       - uses: actions/upload-pages-artifact@v4
