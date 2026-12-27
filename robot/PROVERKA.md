@@ -4,18 +4,34 @@
 
 Чтобы опубликовать: Actions, «Подборка и сайт», Run workflow, впишите номера хороших, например `1 3 5`.
 
-## 1. Мем
+## 1. Видео
 
-Добрый новогодний мем из 2022
+Видео от 7 канал Красноярск
 
-<img src="https://sun9-65.userapi.com/s/v1/ig2/_FGITmST9jKh1q7G_ZIowIcwwMU1tH9RiYUsL9QBJ-M1vnW01HetYzN1KqFHWOZLCtetcnjrbBMlLE1--uGnqnXW.jpg?quality=95&crop=0,0,900,991&as=32x35,48x53,72x79,108x119,160x176,240x264,360x396,480x529,540x595,640x705,720x793,900x991&from=bu&cs=900x0" width="320">
+<img src="https://iv.okcdn.ru/getVideoPreview?id=20167009307286&idx=2&type=39&tkn=DJHnL1QWyKG2jkWR1_E81xISoo4&fn=vid_x&scl=4" width="320">
 
-[Открыть в ВК](https://vk.com/wall-214415871_16516)
+[Открыть в ВК](https://vk.com/wall-49666107_178947)
 
 ## 2. Видео
 
-Милые и смешные животные каждый день🐾❤️
+Клип сообщества МБОУ Украинская школа
 
-<img src="https://iv.okcdn.ru/getVideoPreview?id=22167699065564&idx=1&type=39&tkn=RBFBWoyNEnTD3LBYJDdzF5UAHPk&fn=vid_x&scl=4" width="320">
+<img src="https://iv.okcdn.ru/getVideoPreview?id=21071429241545&idx=0&type=39&tkn=PJvSdlUi81f8HaLTIxaNDCgyhfw&fn=vid_x&scl=4" width="320">
 
-[Открыть в ВК](https://vk.com/wall-243643057_389)
+[Открыть в ВК](https://vk.com/wall-230215187_1398)
+
+## 3. Видео
+
+Клип @zverivideo
+
+<img src="https://iv.okcdn.ru/getVideoPreview?id=22355919571523&idx=0&type=39&tkn=wVD65L-PwBDD4izN9eIo_rljRAo&fn=vid_x&scl=4" width="320">
+
+[Открыть в ВК](https://vk.com/wall-243783576_73)
+
+## 4. Видео
+
+Видео от Школа № 193 Центрального района Санкт-Петербурга
+
+<img src="https://iv.okcdn.ru/getVideoPreview?id=21466560334440&idx=1&type=39&tkn=AgHcFAKHrK_AmagbV_YS_Up3tp8&fn=vid_w&scl=4" width="320">
+
+[Открыть в ВК](https://vk.com/wall-205403643_1454)
