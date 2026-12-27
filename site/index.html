@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Дыхание и смешная пауза</title>
+<meta name="claude:search" content="Сайт с двумя вкладками, чтобы успокоиться и отвлечься. Вкладка «Смешная пауза»: подборка мемов и коротких видео, которую листают вбок. Вкладка дыхания: страница с тремя анимированными дыхательными практиками: квадратное дыхание, техника 4-7-8 и физиологическое дыхание. Практики перелистываются свайпом, стрелками или точками внизу. Человек нажимает «Начать» и дышит вслед за анимацией: заполняются рёбра квадрата, линия с тремя точками или меняется размер круга. Светлый интерфейс в голубых, зелёных и пастельных тонах. Дыхательный тренажёр, breathing exercise.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&display=swap" media="print" onload="this.media='all'">
+<style>
+:root{color-scheme:light;--ink:#17324d;--blue:#2f74bd;--green:#2b8a62;--lilac:#7a78c9;--sun:#ffc92e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:#dcecfb;color:var(--ink);font:500 17px/1.55 Nunito,"Segoe UI",sans-serif;overflow-x:clip}
+section,nav,footer{padding-inline:max(5vw,16px)}
+.in{max-width:1080px;margin:auto}
+h1,h2{line-height:1.1;margin:0;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(30px,4.6vw,46px)}h2{font-size:clamp(26px,3.4vw,36px)}
+p{margin:12px 0 0;max-width:56ch}
+button{font:700 17px Nunito,"Segoe UI",sans-serif;min-height:48px;padding:0 26px;border-radius:24px;border:2px solid var(--c);background:var(--c);color:#fff;cursor:pointer}
+button.alt{background:transparent;color:var(--ink)}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.n{margin-top:14px;font-weight:700}
+</style>
+</head>
+<body>
+<style>
+nav,.pager{background:inherit;position:sticky;z-index:2}
+nav{top:0}
+main{flex:1;display:flex;flex-direction:column;background:inherit}
+.head{padding:clamp(12px,3vw,32px) max(5vw,16px) 0}
+#deck{flex:1;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+#deck::-webkit-scrollbar{display:none}
+#deck:focus-visible{outline:3px solid var(--ink);outline-offset:-4px}
+#deck section{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;align-items:center}
+#deck section>.in{width:100%}
+.pager{bottom:0;display:flex;justify-content:center;align-items:center;padding:6px 16px 10px}
+.pager button{width:44px;min-height:44px;padding:0;border:0;background:none;color:var(--ink);display:grid;place-items:center}
+.pager .d{width:32px}
+.pager .d::before{content:"";width:12px;height:12px;border-radius:50%;background:#9aa8b5;transition:background .25s,transform .25s}
+.pager .d[aria-current]::before{background:var(--ink);transform:scale(1.25)}
+.pager button:disabled{opacity:.25;cursor:default}
+.pager svg{width:24px;margin:0;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:659px){nav ul{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}nav li{flex:none}
+.head{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}
+.two{gap:10px!important}#deck svg{max-width:340px}.go{margin-top:14px}}
+nav ul{list-style:none;margin:0;padding:12px 0;display:flex;flex-wrap:wrap;gap:8px}
+[hidden]{display:none!important}
+nav li>*{display:block;padding:9px 18px;min-height:44px;border:0;border-radius:22px;background:#ffffff80;color:#4f6374;font-size:15px;font-weight:700}
+nav button[aria-current]{background:#fff;color:var(--ink)}
+section{padding-block:clamp(14px,3vw,40px)}
+.two{display:grid;gap:28px;align-items:center}
+@media(min-width:660px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
+#sq{--c:var(--blue)}
+svg{display:block;width:100%;max-width:480px;margin:auto}
+svg text{font:700 19px Nunito,"Segoe UI",sans-serif;fill:var(--ink)}
+svg .num{font-size:58px;font-weight:800}
+#sq circle{fill:#fff;stroke:var(--blue);stroke-width:5}
+#sq circle.on{fill:var(--blue)}
+</style>
+<nav aria-label="Вкладки"><ul class="in">
+<li><button data-v="breath" aria-current="page">Успокаивающие дыхательные практики</button></li><li><button data-v="fun">Смешная пауза</button></li><li><span>Скоро</span></li><li><span>Скоро</span></li>
+</ul></nav>
+<main id="v-breath">
+<div class="head"><h1 class="in">Успокаивающие дыхательные практики</h1></div>
+<div id="deck" tabindex="0" role="group" aria-label="Дыхательные практики, листай вбок">
+<section id="sq"><div class="in">
+<div class="two">
+<div>
+<h2>Квадратное дыхание</h2>
+<p>Четыре этапа по 4 секунды: вдох, задержка, выдох, задержка. Дыши, пока заполняется сторона квадрата.</p>
+<div class="go"><button class="play">Начать</button><button class="alt reset">Сначала</button></div>
+<div class="n">Пройдено циклов: <span class="cyc">0</span></div>
+</div>
+<svg viewBox="0 0 400 370" role="img" aria-label="Квадрат, стороны которого заполняются по ходу дыхания">
+<rect x="70" y="55" width="260" height="260" fill="#f4faff" stroke="#b3d1ee" stroke-width="14"/>
+<path id="edge" d="M70 55H330V315H70Z" pathLength="4" fill="none" stroke="#2f74bd" stroke-width="14" stroke-dasharray="4 4" stroke-dashoffset="4"/>
+<circle cx="70" cy="55" r="14"/><circle cx="330" cy="55" r="14"/><circle cx="330" cy="315" r="14"/><circle cx="70" cy="315" r="14"/>
+<text x="56" y="28">Вдох</text><text x="344" y="28" text-anchor="end">Задержка</text>
+<text x="344" y="356" text-anchor="end">Выдох</text><text x="56" y="356">Задержка</text>
+<text class="num" x="200" y="190" text-anchor="middle">4</text>
+<text class="name" x="200" y="226" text-anchor="middle" aria-live="polite">Вдох</text>
+</svg>
+</div></div></section>
+
+<style>
+#line{--c:var(--green)}
+.top{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+.top>div:first-child{flex:1 1 340px}
+.now{flex:0 0 210px;text-align:center;font-weight:700;font-size:19px}
+.now .num{font-size:72px;line-height:1;font-weight:800}
+.track{position:relative;height:16px;border-radius:8px;background:#fff;margin:44px 0 0 16px}
+.fill{height:100%;width:0;border-radius:8px;background:#4fb487}
+.dot{position:absolute;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:#fff;border:5px solid var(--green);transition:background .25s,box-shadow .25s}
+.dot.on{background:var(--sun);box-shadow:0 0 0 9px #ffc92e66}
+.labs{display:grid;grid-template-columns:4fr 7fr 8fr;margin-top:26px;line-height:1.3;font-size:15px}
+.labs b{display:block;font-size:17px;font-weight:800}
+</style>
+<section id="line"><div class="in">
+<div class="top"><div>
+<h2>Техника 4-7-8</h2>
+<p>Вдох через нос 4 секунды, задержка дыхания 7 секунд, выдох через рот 8 секунд.</p>
+<div class="go"><button class="play">Начать</button><button class="alt reset">Сначала</button></div>
+<div class="n">Пройдено циклов: <span class="cyc">0</span></div>
+</div><div class="now"><div class="num">4</div><div class="name" aria-live="polite">Вдох через нос</div></div></div>
+<div class="track"><div class="fill"></div>
+<i class="dot" style="left:0"></i><i class="dot" style="left:21.0526%"></i><i class="dot" style="left:57.8947%"></i></div>
+<div class="labs"><div><b>Вдох</b>через нос<br>4 с</div><div><b>Задержка</b>7 с</div><div><b>Выдох</b>через рот<br>8 с</div></div>
+</div></section>
+
+<style>
+#orb{--c:#6563b8}
+#ball{fill:#8fb9ec}
+.ring{fill:none;stroke:#a9a5dc;stroke-width:2;stroke-dasharray:5 7}
+.under{text-align:center;font-weight:700;font-size:21px;margin-top:6px}
+footer{padding-block:4px 18px;font-size:15px}footer p{margin:0 auto;text-align:center}
+</style>
+<section id="orb"><div class="in two">
+<div>
+<h2>Физиологическое дыхание</h2>
+<p>Глубокий вдох, сразу за ним короткий до-вдох, затем долгий выдох. Круг растёт вместе с вдохом и сжимается в точку на выдохе.</p>
+<div class="go"><button class="play">Начать</button><button class="alt reset">Сначала</button></div>
+<div class="n">Пройдено циклов: <span class="cyc">0</span></div>
+</div>
+<div><svg viewBox="0 0 400 350" role="img" aria-label="Круг, который расширяется на вдохе и сужается на выдохе">
+<circle id="ball" cx="200" cy="180" r="7"/>
+<circle class="ring" cx="200" cy="180" r="115"/><circle class="ring" cx="200" cy="180" r="150"/>
+<text x="200" y="20" text-anchor="middle">До-вдох</text><text x="200" y="55" text-anchor="middle">Вдох</text>
+</svg><div class="under"><span class="name" aria-live="polite">Глубокий вдох</span></div></div>
+</div></section>
+</div>
+<div class="pager"><button id="prev" aria-label="Предыдущая практика"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button class="d" aria-label="Квадратное дыхание"></button><button class="d" aria-label="Техника 4-7-8"></button><button class="d" aria-label="Физиологическое дыхание"></button>
+<button id="next" aria-label="Следующая практика"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</main>
+<style>
+#v-fun .top2{padding:clamp(8px,3vw,28px) max(5vw,16px) 0;text-align:center}
+#v-fun .top2 p{margin:8px auto 0}
+#reel{--w:min(84vw,340px);flex:1;display:flex;align-items:center;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:20px calc(50% - var(--w)/2)}
+#reel::-webkit-scrollbar{display:none}
+#reel article{flex:none;width:var(--w);scroll-snap-align:center;scroll-snap-stop:always;background:#fff;border-radius:26px;overflow:hidden;opacity:.5;transform:scale(.92);transition:opacity .3s,transform .3s}
+#reel article.on{opacity:1;transform:none}
+#reel h3{margin:0;padding:18px 20px 14px;font-size:19px;line-height:1.3;font-weight:800;white-space:pre-line;min-height:82px;display:grid;align-content:center}
+.pic{position:relative;height:clamp(250px,42vh,400px);background:#eef6fb;display:block;width:100%}
+.pic>svg,.pic>img,.pic>iframe{position:absolute;inset:0;width:100%;height:100%;max-width:none;border:0;object-fit:contain}
+.pic.v{height:clamp(320px,52vh,500px);background:#17324d}
+.pic.v button{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:0;background:none;display:grid;place-items:center}
+.pic.v button svg{width:76px;margin:0}
+#reel .src{display:block;padding:10px 20px 14px;font-size:14px;color:#3d5a73}
+.count{min-width:90px;text-align:center;font-weight:700}
+</style>
+<main id="v-fun" hidden>
+<div class="top2"><h1>Смешная пауза</h1><p>Листай вбок и просто отдыхай. <span id="when"></span></p></div>
+<div id="reel" tabindex="0" role="group" aria-label="Подборка мемов и видео, листай вбок"></div>
+<div class="pager"><button id="fprev" aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+<span class="count" id="count" aria-live="polite"></span>
+<button id="fnext" aria-label="Дальше"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</main>
+<footer id="note"><p>Если закружилась голова или стало некомфортно, остановись и дыши как обычно.</p></footer>
+<script>
+{
+const all=[];
+// steps: [название этапа, секунды]. Длительность меняется здесь.
+function practice(id,steps,draw){
+  const el=document.getElementById(id),q=s=>el.querySelector(s);
+  const total=steps.reduce((a,s)=>a+s[1],0);
+  let time=0,last=0,raf=0,label='';
+  const show=()=>{
+    let t=time%total,i=0;
+    while(i<steps.length-1&&t>=steps[i][1]){t-=steps[i][1];i++}
+    const p=Math.min(1,t/steps[i][1]);
+    draw(i,p,time>0,el);
+    if(label!==steps[i][0])q('.name').textContent=label=steps[i][0];
+    const num=q('.num');if(num)num.textContent=Math.max(1,Math.ceil(steps[i][1]-t));
+    q('.cyc').textContent=Math.floor(time/total);
+  };
+  const tick=now=>{time+=(now-last)/1000;last=now;show();raf=requestAnimationFrame(tick)};
+  const pause=()=>{cancelAnimationFrame(raf);raf=0;q('.play').textContent=time?'Продолжить':'Начать'};
+  const start=()=>{all.forEach(x=>x.pause());last=performance.now();raf=requestAnimationFrame(n=>{last=n;tick(n)});q('.play').textContent='Пауза'};
+  q('.play').onclick=()=>raf?pause():start();
+  q('.reset').onclick=()=>{time=0;pause();show()};
+  all.push({pause});show();
+}
+practice('sq',[['Вдох',4],['Задержка',4],['Выдох',4],['Задержка ',4]],(i,p,on,el)=>{
+  el.querySelector('#edge').style.strokeDashoffset=4-i-p;
+  el.querySelectorAll('circle').forEach((c,k)=>c.classList.toggle('on',on&&k<=i));
+});
+practice('line',[['Вдох через нос',4],['Задержка дыхания',7],['Выдох через рот',8]],(i,p,on,el)=>{
+  el.querySelector('.fill').style.width=([0,4,11][i]+p*[4,7,8][i])/19*100+'%';
+  el.querySelectorAll('.dot').forEach((d,k)=>d.classList.toggle('on',on&&k<=i));
+});
+practice('orb',[['Глубокий вдох',3],['Короткий до-вдох',1],['Долгий выдох',6]],(i,p,on,el)=>{
+  const r=[7,115,150,7],e=(1-Math.cos(Math.PI*p))/2;
+  el.querySelector('#ball').setAttribute('r',r[i]+(r[i+1]-r[i])*e);
+});
+// Листание: фон плавно перетекает из цвета одной практики в цвет другой.
+const deck=document.getElementById('deck'),slides=[...deck.children].filter(e=>e.matches('section')),dots=[...document.querySelectorAll('.d')];
+const prev=document.getElementById('prev'),next=document.getElementById('next');
+const tones=[[220,236,251],[217,241,227],[233,230,250]];
+let cur=-1;
+const go=k=>deck.scrollTo({left:Math.max(0,Math.min(slides.length-1,k))*deck.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+const sync=()=>{
+  if(!deck.clientWidth)return;
+  const x=Math.max(0,Math.min(slides.length-1,deck.scrollLeft/deck.clientWidth||0)),a=Math.min(slides.length-2,Math.floor(x)),k=Math.round(x);
+  document.body.style.backgroundColor='rgb('+tones[a].map((v,j)=>Math.round(v+(tones[a+1][j]-v)*(x-a)))+')';
+  if(k===cur)return;
+  if(cur>=0)all.forEach(p=>p.pause());
+  cur=k;
+  slides.forEach((e,j)=>e.inert=j!==k);
+  dots.forEach((d,j)=>j===k?d.setAttribute('aria-current','true'):d.removeAttribute('aria-current'));
+  prev.disabled=k===0;next.disabled=k===slides.length-1;
+};
+deck.addEventListener('scroll',sync,{passive:true});
+prev.onclick=()=>go(cur-1);next.onclick=()=>go(cur+1);dots.forEach((d,k)=>d.onclick=()=>go(k));
+document.addEventListener('keydown',e=>{const s={ArrowLeft:-1,ArrowRight:1}[e.key];if(s){e.preventDefault();view==='fun'?fgo(fcur+s):go(cur+s)}});
+sync();
+
+// ===== Вкладка «Смешная пауза» =====
+// Подборка берётся из файла feed.js. Пока он пустой, показываются эти рисунки.
+const eye=(x,y,r=13,p=5)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff"/><circle cx="${x}" cy="${y}" r="${p}" fill="#17324d"/>`;
+const pic=(bg,b)=>`<svg viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="-200" y="-200" width="700" height="700" fill="${bg}"/>${b}</svg>`;
+const starter=[
+{text:'Каникулы, план: спорт, книги, режим.\nКаникулы, день первый:',svg:pic('#d9f1e3',`<rect x="25" y="120" width="250" height="90" rx="30" fill="#7fb8a0"/><rect x="50" y="80" width="200" height="90" rx="30" fill="#96cbb4"/><ellipse cx="150" cy="140" rx="62" ry="54" fill="#d9a566"/><circle cx="113" cy="160" r="4" fill="#b17f43"/><circle cx="182" cy="112" r="4" fill="#b17f43"/><path d="M118 130h22M160 130h22" stroke="#17324d" stroke-width="5" stroke-linecap="round"/><path d="M138 150q12 8 24 0" stroke="#17324d" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M75 165q75-22 150 0v50H75z" fill="#6f9fd8"/><path d="M75 188h150" stroke="#8fb9ec" stroke-width="10"/><rect x="12" y="140" width="42" height="75" rx="20" fill="#6ba68d"/><rect x="246" y="140" width="42" height="75" rx="20" fill="#6ba68d"/>`)},
+{text:'Я: сегодня лягу пораньше.\nЯ в 2:47: «А как спят улитки?»',svg:pic('#2c4a72',`<circle cx="245" cy="50" r="24" fill="#ffe9a8"/><circle cx="255" cy="43" r="21" fill="#2c4a72"/><circle cx="50" cy="45" r="3" fill="#fff"/><circle cx="110" cy="28" r="2" fill="#fff"/><circle cx="180" cy="60" r="3" fill="#fff"/><rect x="-200" y="215" width="700" height="250" fill="#4f7f6d"/><path d="M50 215q0-26 40-26h95q18 0 22-28l4-40h26l-2 60q-2 34-40 34z" fill="#f0c48e"/><path d="M216 124l-8-36M232 124l10-36" stroke="#f0c48e" stroke-width="7" stroke-linecap="round"/>${eye(207,82,17,7)}${eye(243,82,17,7)}<circle cx="120" cy="150" r="58" fill="#c98aa8"/><path d="M120 150m0 0a12 12 0 1 1 22 8a28 28 0 1 1-46-26a44 44 0 1 1 62 60" fill="none" stroke="#a7647f" stroke-width="8" stroke-linecap="round"/><path d="M216 146q8 5 16 0" stroke="#17324d" stroke-width="4" fill="none" stroke-linecap="round"/>`)},
+{text:'Стирка вернула один носок из двух.\nА второй в это время:',svg:pic('#bfe3f7',`<circle cx="245" cy="50" r="30" fill="#ffd866"/><rect x="-200" y="165" width="700" height="40" fill="#5fb0dc"/><rect x="-200" y="200" width="700" height="260" fill="#f7e2b0"/><path d="M100 60h70v95q0 14 14 18l28 9q22 8 18 28-3 16-24 16h-60q-46 0-46-46z" fill="#f28f7c"/><path d="M100 60h70v22h-70z" fill="#fff"/><path d="M100 150h71M106 196h40" stroke="#fff" stroke-width="9"/><rect x="104" y="98" width="28" height="19" rx="7" fill="#17324d"/><rect x="140" y="98" width="28" height="19" rx="7" fill="#17324d"/><path d="M128 104h16" stroke="#17324d" stroke-width="5"/><path d="M122 130q14 12 28 0" stroke="#17324d" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M35 185h36l-6 42H41z" fill="#8fd0a8"/><path d="M53 185l14-34" stroke="#17324d" stroke-width="4"/>`)},
+{text:'Снаружи: «Я спокоен, к контрольной готов».\nВнутри:',svg:pic('#dff2fb',`<rect x="-200" y="135" width="700" height="400" fill="#7cc0e4"/><path d="M75 118q-22-6-24-30 40 20 80 8 20-6 34-4v-20q0-32 32-32t32 32q0 22-12 34 8 44-40 52H115q-34-4-40-40z" fill="#ffd34f"/><path d="M226 66l32 8-30 12z" fill="#f28c38"/><circle cx="205" cy="64" r="5" fill="#17324d"/><path d="M100 112q30 22 62 0" stroke="#e0ac25" stroke-width="6" fill="none" stroke-linecap="round"/><g stroke="#f28c38" stroke-width="8" stroke-linecap="round" fill="none"><path d="M125 158l-22 42-20-6M150 158l4 50 22 6M138 158l-8 56-22 8M162 158l26 34 20-8"/></g><g stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"><path d="M60 175q-14 18 0 36M222 170q16 18 2 38M100 236q30 12 74 0"/></g>`)},
+{text:'Телефон на 1%: держится сорок минут.\nОн же на 20%:',svg:pic('#e9e6fa',`<g transform="rotate(-8 150 130)"><rect x="95" y="22" width="110" height="212" rx="20" fill="#3b4a63"/><rect x="104" y="36" width="92" height="184" rx="8" fill="#f4faff"/><rect x="118" y="50" width="54" height="22" rx="5" fill="none" stroke="#17324d" stroke-width="4"/><rect x="174" y="56" width="5" height="10" fill="#17324d"/><rect x="122" y="54" width="10" height="14" fill="#f28f7c"/><path d="M122 104l14 14m0-14l-14 14M164 104l14 14m0-14l-14 14" stroke="#17324d" stroke-width="5" stroke-linecap="round"/><path d="M134 152q16-16 32 0" stroke="#17324d" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M152 150v18q8 8 12-2v-14z" fill="#f28f7c"/></g><path d="M208 120q34-6 40-40" stroke="#3b4a63" stroke-width="9" fill="none" stroke-linecap="round"/><circle cx="250" cy="72" r="13" fill="#fff" stroke="#3b4a63" stroke-width="6"/>`)},
+{text:'4 утра. Все спят, тишина.\nКот: «Пора».',svg:pic('#40588a',`<rect x="25" y="25" width="85" height="85" rx="6" fill="#22375e" stroke="#7f96c4" stroke-width="7"/><circle cx="82" cy="52" r="12" fill="#ffe9a8"/><path d="M67 28v80M28 67h80" stroke="#7f96c4" stroke-width="5"/><rect x="-200" y="215" width="700" height="250" fill="#8a6f5c"/><path d="M225 215q52-14 36-70" stroke="#e39a55" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M110 225q-6-70 50-76 60 4 72 76z" fill="#f0a860"/><path d="M112 74l8-42 32 24h26l32-24 8 42q12 72-53 74-65-2-53-74z" fill="#f5b26c"/><path d="M124 48l4 18 14-10zM206 48l-4 18-14-10z" fill="#f28f7c"/>${eye(142,92,21,15)}${eye(190,92,21,15)}<circle cx="147" cy="86" r="5" fill="#fff"/><circle cx="195" cy="86" r="5" fill="#fff"/><path d="M160 116h12l-6 7zM152 129q7 6 14-4 7 10 14 4" fill="#17324d" stroke="#17324d" stroke-width="2"/><path d="M116 112l-28-5M116 122l-27 6M216 112l28-5M216 122l27 6" stroke="#fff" stroke-width="3" stroke-linecap="round"/><ellipse cx="146" cy="222" rx="17" ry="10" fill="#fff"/><ellipse cx="190" cy="222" rx="17" ry="10" fill="#fff"/>`)}
+];
+const reel=document.getElementById('reel'),count=document.getElementById('count'),fp=document.getElementById('fprev'),fn=document.getElementById('fnext');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,safe=u=>/^https:\/\//.test(u||'');
+const mk=(t,c,p)=>{const e=document.createElement(t);if(c)e.className=c;if(p)p.append(e);return e};
+let view='breath',fcur=-1,cards=[];
+const cover=(box,it)=>{ // обложка видео: плеер ВК загружается только по нажатию
+  box.replaceChildren();
+  if(safe(it.thumb)){const i=mk('img','',box);i.src=it.thumb;i.alt='';i.loading='lazy'}
+  const b=mk('button','',box);b.setAttribute('aria-label','Включить видео');
+  b.innerHTML='<svg viewBox="0 0 76 76"><circle cx="38" cy="38" r="36" fill="#fffd"/><path d="M30 23l24 15-24 15z" fill="#2f74bd"/></svg>';
+  b.onclick=()=>{const f=mk('iframe');f.src=`https://vk.com/video_ext.php?oid=${+it.oid}&id=${+it.id}&hd=2&autoplay=1`;f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;f.title=it.text||'Видео';box.replaceChildren(f)};
+};
+const build=()=>{
+  const F=window.FEED,own=!(F&&Array.isArray(F.items)&&F.items.length),items=own?starter:F.items;
+  document.getElementById('when').textContent=own?'Это стартовая подборка.':F.date?'Подборка от '+F.date+'.':'';
+  reel.replaceChildren();
+  cards=items.map((it,k)=>{
+    const a=mk('article','',reel);
+    if(it.text)mk('h3','',a).textContent=it.text;
+    const box=mk('div',it.oid?'pic v':'pic',a);
+    if(it.oid)cover(box,it);
+    else if(own)box.innerHTML=it.svg;
+    else if(safe(it.img)){const i=mk('img','',box);i.src=it.img;i.alt=it.text||'Мем';i.loading='lazy'}
+    if(safe(it.src)){const l=mk('a','src',a);l.href=it.src;l.target='_blank';l.rel='noopener';l.textContent='Источник: ВКонтакте'}
+    a.addEventListener('click',e=>{if(k!==fcur){e.preventDefault();e.stopPropagation();fgo(k)}},true);
+    return {a,box,it};
+  });
+  fcur=-1;fsync();
+};
+const fgo=(k,quick)=>{k=Math.max(0,Math.min(cards.length-1,k));reel.scrollTo({left:cards[k].a.offsetLeft-cards[0].a.offsetLeft,behavior:quick||calm?'auto':'smooth'})};
+const fsync=()=>{
+  if(!reel.clientWidth||!cards.length)return;
+  const step=cards.length>1?cards[1].a.offsetLeft-cards[0].a.offsetLeft:1,k=Math.max(0,Math.min(cards.length-1,Math.round(reel.scrollLeft/step)));
+  if(k===fcur)return;
+  const old=cards[fcur];if(old&&old.it.oid&&old.box.querySelector('iframe'))cover(old.box,old.it);
+  fcur=k;cards.forEach((c,j)=>c.a.classList.toggle('on',j===k));
+  count.textContent=(k+1)+' из '+cards.length;fp.disabled=k===0;fn.disabled=k===cards.length-1;
+};
+reel.addEventListener('scroll',fsync,{passive:true});
+fp.onclick=()=>fgo(fcur-1);fn.onclick=()=>fgo(fcur+1);
+
+// ===== Переключение вкладок =====
+const tabs=[...document.querySelectorAll('nav button')];
+const open=v=>{
+  if(v===view)return;
+  all.forEach(p=>p.pause());
+  const c=cards[fcur];if(c&&c.box.querySelector('iframe'))cover(c.box,c.it);
+  view=v;
+  for(const n of ['breath','fun'])document.getElementById('v-'+n).hidden=n!==v;
+  document.getElementById('note').hidden=v!=='breath';
+  tabs.forEach(t=>{if(t.dataset.v===v){t.setAttribute('aria-current','page');t.scrollIntoView({inline:'center',block:'nearest'})}else t.removeAttribute('aria-current')});
+  if(v==='fun'){document.body.style.backgroundColor='rgb(255,241,204)';const k=Math.max(0,fcur);fsync();fgo(k,true)}
+  else{const k=cur;deck.scrollTo({left:k*deck.clientWidth,behavior:'auto'});sync()}
+  scrollTo(0,0);
+};
+const fromHash=()=>open(location.hash==='#fun'?'fun':'breath');
+tabs.forEach(t=>t.onclick=()=>{open(t.dataset.v);location.hash=t.dataset.v});
+addEventListener('hashchange',fromHash);
+build();fromHash();
+const js=document.createElement('script');js.src='feed.js?'+new Date().toDateString().replace(/ /g,'-');js.onload=build;document.head.append(js);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)all.forEach(x=>x.pause())});
+}
+</script>
+</body>
+</html>

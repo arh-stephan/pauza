@@ -1,0 +1,10 @@
+{
+  "groups": [],
+  "queries": ["смешной мем", "смешное видео", "школьные мемы", "мемы про животных", "юмор"],
+  "memes": 8,
+  "videos": 8,
+  "max_seconds": 60,
+  "block": [],
+  "models": ["GigaChat-3-Ultra", "GigaChat-2-Max", "GigaChat"],
+  "feed": "../site/feed.js"
+}
